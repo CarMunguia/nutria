@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Confirma tu correo | nutria</title>
+  </head>
+  <body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#1f2a24;">
+    <div style="display:none;max-height:0;overflow:hidden;opacity:0;">
+      Confirma tu correo para terminar de preparar tu espacio de trabajo en Nutria.
+    </div>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f6f1e7;padding:36px 16px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:600px;background:#ffffff;border:1px solid #e8e4da;border-radius:24px;overflow:hidden;">
+            <tr>
+              <td style="padding:30px 36px 22px;">
+                <div style="font-size:27px;font-weight:700;letter-spacing:-1px;color:#1e4d3b;">nutria<span style="color:#7dba3c;">.</span></div>
+                <div style="margin-top:8px;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#9a6a47;">Tu trabajo, en armonía</div>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:6px 36px 36px;">
+                <div style="width:54px;height:5px;border-radius:5px;background:#7dba3c;"></div>
+                <h1 style="margin:25px 0 12px;font-size:30px;line-height:1.2;color:#1e4d3b;">¡Qué gusto tenerte aquí!</h1>
+                <p style="margin:0;font-size:16px;line-height:1.7;color:#536058;">Confirma tu correo para verificar tu cuenta y continuar preparando tu espacio en Nutria.</p>
+                <table role="presentation" cellspacing="0" cellpadding="0" style="margin:28px 0;">
+                  <tr>
+                    <td align="center" style="border-radius:999px;background:#1e4d3b;">
+                      <a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 26px;color:#ffffff;text-decoration:none;font-size:15px;font-weight:700;">Confirmar mi correo</a>
+                    </td>
+                  </tr>
+                </table>
+                <div style="padding:18px 20px;border-radius:16px;background:#f6f1e7;">
+                  <p style="margin:0 0 10px;font-size:14px;font-weight:700;color:#1e4d3b;">Un solo lugar para acompañar cada avance</p>
+                  <p style="margin:0;font-size:14px;line-height:1.8;color:#536058;">Nutrición y planes alimenticios<br />Entrenamientos y seguimiento<br />El progreso de tus clientes, contigo</p>
+                </div>
+                <p style="margin:24px 0 8px;font-size:13px;line-height:1.6;color:#68736c;">Al confirmar, podrás completar tu perfil y configurar tu organización. Tus 30 días de prueba empiezan cuando termines esa configuración.</p>
+                <p style="margin:22px 0 0;font-size:12px;line-height:1.6;color:#7a837c;">Si el botón no funciona, copia y pega este enlace en tu navegador:</p>
+                <p style="margin:8px 0 0;word-break:break-all;font-size:12px;line-height:1.6;">
+                  <a href="{{ .ConfirmationURL }}" style="color:#1e4d3b;">{{ .ConfirmationURL }}</a>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:20px 36px;background:#fbfaf7;border-top:1px solid #eeeae2;">
+                <p style="margin:0;font-size:12px;line-height:1.6;color:#828a84;">Si no creaste una cuenta en Nutria, puedes ignorar este mensaje.</p>
+                <p style="margin:8px 0 0;font-size:12px;color:#1e4d3b;font-weight:700;">Nutria · Tu práctica, en armonía</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
